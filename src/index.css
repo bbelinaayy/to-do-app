@@ -1,13 +1,143 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:#f3f4f6;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Başlık */
+
+.header{
+  text-align:center;
+  font-size:52px; /* enlarged header */
+  font-weight:bold;
+  margin-top:40px;
+  color:#4f46e5;
+}
+
+/* Görev ekleme alanı */
+
+.add-container{
+  /* flow naturally below the header/inside container */
+  margin:20px 0;
+  background:white;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.add-container input{
+  padding:25px;
+  font-size:18px; /* larger input text */
+  border:1px solid #ccc;
+  border-radius:6px;
+  margin-right:10px;
+}
+
+
+.add-container button{
+  padding:14px 20px; /* bigger clickable area */
+  font-size:18px;    /* larger text */
+  border:none;
+  background:#4f46e5;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* görev listesi */
+
+.todo-container{
+  width:500px;
+  margin:40px auto;
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.todo-title{
+  font-size:28px; /* bigger section title */
+  margin-bottom:15px;
+  font-weight:bold;
+}
+
+/* görev item */
+
+.todo-item{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:12px; /* slightly larger padding */
+  margin-bottom:10px;
+  background: #95c6ff44;/* stronger white background */
+  border:1px solid #e5e7eb; /* light gray border for emphasis */
+  border-radius:8px;
+  font-size:18px; /* increase item text size */
+  box-shadow:0 1px 3px rgba(0,0,0,0.1); /* subtle shadow */
+}
+
+/* sol taraf */
+
+.todo-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+/* yuvarlak checkbox */
+
+.check-btn{
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  border:2px solid #4f46e5;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+}
+
+.checked{
+  background:#4f46e5;
+  color:white;
+}
+
+/* tamamlanan görev */
+
+.completed{
+  text-decoration:line-through;
+  color:gray;
+}
+
+/* creation date under todo text */
+
+.todo-date{
+  font-size:12px;
+  color:#6b7280; /* gray-500 */
+  margin-top:2px;
+}
+
+/* butonlar */
+
+.btn-group button{
+  margin-left:5px;
+  border:none;
+  padding:6px 10px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.update-btn{
+  background:#22c55e;
+  color:white;
+}
+
+.delete-btn{
+  background:#ef4444;
+  color:white;
+}
+
+.save-btn{
+  background:#3b82f6;
+  color:white;
 }
